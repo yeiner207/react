@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-      <h1 >primera app en react</h1>
+      <h1 >mi primera app en react</h1>
     </>
   )
 }
